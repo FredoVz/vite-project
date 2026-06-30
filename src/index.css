@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.p-6 {
+    padding: 1.5rem;
+}
+
+.max-w-sm {
+    max-width: 24rem;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@layer components {
+    .tombol-ungu {
+        @apply py-2 px-4 bg-blue-500 text-white font-semibold 
+            rounded-lg shadow-md hover:bg-blue-700 focus:outline-none 
+            focus:ring-2 focus:ring-blue-400/75 cursor-pointer;
+            /*focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75 cursor-pointer;*/
+    }
+}
